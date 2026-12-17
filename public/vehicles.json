@@ -344,30 +344,6 @@
       "priceBefore": "$13,900"
     },
     {
-      "id": "wa-805c04306283",
-      "title": "HYUNDAI VENUE",
-      "price": "$16,500",
-      "year": "2020",
-      "kms": "117.000 Kms",
-      "img": "/fotos/wa-805c04306283.jpg",
-      "images": [
-        "/fotos/wa-805c04306283.jpg",
-        "/fotos/wa-805c04306283_2.jpg",
-        "/fotos/wa-805c04306283_3.jpg",
-        "/fotos/wa-805c04306283_4.jpg",
-        "/fotos/wa-805c04306283_5.jpg",
-        "/fotos/wa-805c04306283_6.jpg",
-        "/fotos/wa-805c04306283_7.jpg"
-      ],
-      "description": "Hyundai Venue 1.6 AC TM año 2020, 117 mil kms, llantas nuevas, full equipo, toda prueba. Precio $16500",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "addedAt": "2026-10-21T01:52:04.441640+00:00"
-    },
-    {
       "id": "wa-60e33a753bb6",
       "title": "VESPA ANIVERSARIO 70",
       "price": "$3,200",
@@ -1059,6 +1035,6 @@
       "addedAt": "2026-12-17T04:36:03.078734+00:00"
     }
   ],
-  "total": 44,
+  "total": 43,
   "updated": "2026-12-17T04:36:03.207289+00:00"
 }
