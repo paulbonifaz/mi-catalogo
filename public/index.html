@@ -132,6 +132,8 @@
   .modal-actions { display: flex; gap: 10px; flex-wrap: wrap; }
   .btn-whatsapp { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #25d366; color: white; padding: 12px 20px; border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; font-family: 'DM Sans', sans-serif; }
   .btn-whatsapp svg { width: 18px; height: 18px; fill: white; }
+  .btn-share { padding: 12px 18px; border: 1px solid var(--border-strong); background: var(--surface); border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: 'DM Sans', sans-serif; color: var(--text); }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--dark); color: #fff; padding: 12px 18px; border-radius: 10px; font-size: 14px; z-index: 200; box-shadow: 0 6px 24px rgba(0,0,0,.25); max-width: 90vw; text-align: center; }
   .btn-close-modal { padding: 12px 20px; border: 1px solid var(--border-strong); background: none; border-radius: 10px; font-size: 14px; cursor: pointer; font-family: 'DM Sans', sans-serif; color: var(--text-muted); }
 
   .loading-state { grid-column: 1/-1; text-align: center; padding: 5rem 2rem; color: var(--text-muted); }
@@ -225,6 +227,7 @@
           <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.123 1.526 5.855L.057 23.882l6.162-1.615A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.88 9.88 0 01-5.031-1.374l-.361-.214-3.741.981.998-3.648-.235-.374A9.861 9.861 0 012.106 12C2.106 6.58 6.58 2.106 12 2.106c5.42 0 9.894 4.474 9.894 9.894 0 5.42-4.474 9.894-9.894 9.894z"/></svg>
           Consultar por WhatsApp
         </a>
+        <button class="btn-share" id="modal-share" onclick="shareVehicle()">Compartir</button>
         <button class="btn-close-modal" onclick="closeModal()">Cerrar</button>
       </div>
     </div>
@@ -274,6 +277,7 @@ async function loadVehicles() {
     refreshBrands();
     goPage(1);
     renderGrid();
+    openSharedVehicle();
   } catch(e) {
     document.getElementById('grid').innerHTML = '<div class="empty-state"><p>Error al cargar. Intenta de nuevo.</p></div>';
   } finally {
@@ -407,7 +411,36 @@ function scrollToGrid() {
   document.querySelector('.controls').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+// ---- link de UN vehiculo: /auto/<id> (vista previa) -> /?auto=<id> (abre su ficha)
+let modalV = null, sharedChecked = false;
+function vehicleLink(v) { return `${location.origin}/auto/${encodeURIComponent(v.id)}`; }
+function showToast(text, ms) {
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = text;
+  document.body.appendChild(t); setTimeout(() => t.remove(), ms || 3000);
+}
+function openSharedVehicle() {
+  if (sharedChecked) return;
+  sharedChecked = true;
+  const id = new URLSearchParams(location.search).get('auto');
+  if (!id) return;
+  const v = allVehicles.find(x => x.id === id);
+  if (v) openModal(v);
+  else { history.replaceState(null, '', location.pathname); showToast('Ese vehículo ya no está disponible. Mira los demás 👇', 5000); }
+}
+async function shareVehicle() {
+  if (!modalV) return;
+  const v = modalV, url = vehicleLink(v);
+  const text = `${v.title} ${v.year || ''} — ${v.price || 'Consultar precio'}`.replace(/\s+/g, ' ').trim();
+  if (navigator.share) {
+    try { await navigator.share({ title: text, text, url }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); showToast('Link copiado: pégalo donde quieras'); }
+  catch (e) { prompt('Copia este link:', url); }
+}
+
 function openModal(v) {
+  modalV = v;
+  if (v.id) history.replaceState(null, '', `?auto=${encodeURIComponent(v.id)}`);
   const msg = encodeURIComponent(`Hola Paul, estoy interesado en el ${v.title} ${v.year} (${v.price}). ¿Está disponible?`);
   galImgs = (v.images && v.images.length) ? v.images : (v.img ? [v.img] : []);
   galIdx = 0;
@@ -458,6 +491,8 @@ function closeModal(e) {
   if (e && e.target !== document.getElementById('modal-overlay')) return;
   document.getElementById('modal-overlay').classList.remove('open');
   document.body.style.overflow = '';
+  modalV = null;
+  if (location.search) history.replaceState(null, '', location.pathname);
 }
 
 document.addEventListener('keydown', e => {
@@ -465,7 +500,7 @@ document.addEventListener('keydown', e => {
     if (e.key === 'ArrowRight') galGo(1);
     if (e.key === 'ArrowLeft') galGo(-1);
   }
-  if (e.key === 'Escape') { document.getElementById('modal-overlay').classList.remove('open'); document.body.style.overflow = ''; }});
+  if (e.key === 'Escape' && document.getElementById('modal-overlay').classList.contains('open')) closeModal();});
 loadVehicles();
 </script>
 </body>

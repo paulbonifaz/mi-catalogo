@@ -3,6 +3,7 @@
   "outputDirectory": "public",
   "rewrites": [
     { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/auto/:id", "destination": "/api/auto?id=:id" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
