@@ -601,6 +601,16 @@
       "description": "SUZUKI S-CROSS BOOSTERJET GLS, AÑO 2024, TRASMISIÓN AUTOMÁTICA, MOTOR 1.4, RECORRIDO 40000 KM, UNICO DUEÑO, $23400",
       "removedAt": "2026-12-17T04:38:41.091Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-0759a57b0022",
+      "title": "TOYOTA YARIS",
+      "year": "2019",
+      "kms": "108.000 Kms",
+      "price": "$13,850",
+      "description": "Flamante Toyota Yaris 2019, 1.5 AT sedan, full equipo, llantas nuevas, cero choques, papeles al día, 108.000 km, $14.400",
+      "removedAt": "2026-12-17T04:38:50.244Z",
+      "reason": "eliminado"
     }
   ]
 }
