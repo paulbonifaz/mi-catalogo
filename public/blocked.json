@@ -557,6 +557,16 @@
       "description": "Hyundai Venue 1.6 AC TM año 2020, 117 mil kms, llantas nuevas, full equipo, toda prueba. Precio $16500",
       "removedAt": "2026-12-17T04:38:08.001Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-d0880406ce72",
+      "title": "KIA SELTOS LX",
+      "year": "2022",
+      "kms": "75.000 Kms",
+      "price": "$20,400",
+      "description": "KIA SELTOS LX, AÑO 2022, TRASMISIÓN MANUAL DE 6 VELOCIDADES, FULL EQUIPO, RECORRIDO 75000 KM, MOTOR 1.6, $20400",
+      "removedAt": "2026-12-17T04:38:11.072Z",
+      "reason": "eliminado"
     }
   ]
 }
