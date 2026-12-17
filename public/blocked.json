@@ -524,6 +524,16 @@
       "description": "Nissan Murano AC 3.5 5P 4X2 TA año 2012, 93 mil kms, llantas nuevas Good Year, 2 llaves originales, placas P-3. Precio $12500",
       "removedAt": "2026-11-24T22:04:34.542Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-4adb15f65b5f",
+      "title": "AUDI Q5 QUATTRO",
+      "year": "2013",
+      "kms": "115.000 Kms",
+      "price": "$16,400",
+      "description": "Flamante AUDI Q5 QUATTRO (alemán) , año 2013 , T/A , motor 2.000 , asientos de cuero , llantas nuevas , 115.000 kilómetros , precio $16.400 , recibimos tú vehículo",
+      "removedAt": "2026-12-17T04:37:26.754Z",
+      "reason": "eliminado"
     }
   ]
 }
