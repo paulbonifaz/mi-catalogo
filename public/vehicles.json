@@ -1374,11 +1374,37 @@
       "tipo": "auto",
       "source": "wa",
       "url": "",
-      "fotosChat": 30,
+      "fotosChat": 12,
       "priceBefore": "",
       "addedAt": "2026-12-17T06:02:34.225170+00:00"
+    },
+    {
+      "id": "wa-df92cd0c7256",
+      "title": "CHANGAN CS55 LUXURY",
+      "price": "$13,900",
+      "year": "2019",
+      "kms": "67.000 Kms",
+      "img": "/fotos/wa-df92cd0c7256.jpg",
+      "images": [
+        "/fotos/wa-df92cd0c7256.jpg",
+        "/fotos/wa-df92cd0c7256_2.jpg",
+        "/fotos/wa-df92cd0c7256_3.jpg",
+        "/fotos/wa-df92cd0c7256_4.jpg",
+        "/fotos/wa-df92cd0c7256_5.jpg",
+        "/fotos/wa-df92cd0c7256_6.jpg",
+        "/fotos/wa-df92cd0c7256_7.jpg"
+      ],
+      "description": "CHANGAN CS55 LUXURY AÑO 2019, FULL EQUIPO, CON TECHO PANORÁMICO, TRASMISIÓN MANUAL, MOTOR 1.5, RECORRIDO 67000 KM, $13900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 18,
+      "priceBefore": "",
+      "addedAt": "2026-12-17T06:09:51.940806+00:00"
     }
   ],
-  "total": 56,
-  "updated": "2026-12-17T06:02:34.250165+00:00"
+  "total": 57,
+  "updated": "2026-12-17T06:09:51.979588+00:00"
 }
