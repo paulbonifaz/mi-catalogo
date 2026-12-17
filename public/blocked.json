@@ -568,6 +568,16 @@
       "description": "KIA SELTOS LX, AÑO 2022, TRASMISIÓN MANUAL DE 6 VELOCIDADES, FULL EQUIPO, RECORRIDO 75000 KM, MOTOR 1.6, $20400",
       "removedAt": "2026-12-17T04:38:11.072Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-9dd4ce193a73",
+      "title": "RAM 700",
+      "year": "2027",
+      "kms": "3.000 Kms",
+      "price": "$20,500",
+      "description": "RAM 700 1.3 AC TM DC año 2027, 3 mil kms, ÚNICO DUEÑO, garantía de casa, aros rin 16, lona cubre balde, totalmente nueva. Precio $20500",
+      "removedAt": "2026-12-17T04:38:24.571Z",
+      "reason": "eliminado"
     }
   ]
 }
