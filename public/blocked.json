@@ -590,6 +590,16 @@
       "description": "SINOTRUK U70B, AÑO 2026, FULL EQUIPO, 3 FILAS DE ASIENTOS, TRASMISIÓN MANUAL, MOTOR 1.5 TURBO, RECORRIDO 27000 KM, $17400",
       "removedAt": "2026-12-17T04:38:30.915Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-191b3927d0f2",
+      "title": "SUZUKI S-CROSS BOOSTERJET GLS",
+      "year": "2024",
+      "kms": "40.000 Kms",
+      "price": "$22,900",
+      "description": "SUZUKI S-CROSS BOOSTERJET GLS, AÑO 2024, TRASMISIÓN AUTOMÁTICA, MOTOR 1.4, RECORRIDO 40000 KM, UNICO DUEÑO, $23400",
+      "removedAt": "2026-12-17T04:38:41.091Z",
+      "reason": "eliminado"
     }
   ]
 }
