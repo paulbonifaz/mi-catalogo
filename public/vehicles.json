@@ -444,32 +444,6 @@
       "priceBefore": "$13,200"
     },
     {
-      "id": "wa-0759a57b0022",
-      "title": "TOYOTA YARIS",
-      "price": "$13,850",
-      "year": "2019",
-      "kms": "108.000 Kms",
-      "img": "/fotos/wa-0759a57b0022.jpg",
-      "images": [
-        "/fotos/wa-0759a57b0022.jpg",
-        "/fotos/wa-0759a57b0022_2.jpg",
-        "/fotos/wa-0759a57b0022_3.jpg",
-        "/fotos/wa-0759a57b0022_4.jpg",
-        "/fotos/wa-0759a57b0022_5.jpg",
-        "/fotos/wa-0759a57b0022_6.jpg",
-        "/fotos/wa-0759a57b0022_7.jpg"
-      ],
-      "description": "Flamante Toyota Yaris 2019, 1.5 AT sedan, full equipo, llantas nuevas, cero choques, papeles al día, 108.000 km, $14.400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 13,
-      "addedAt": "2026-10-26T03:17:51.947234+00:00",
-      "priceBefore": "$14,400"
-    },
-    {
       "id": "wa-142037c1c690",
       "title": "NISSAN KICKS DRIVE",
       "price": "$16,400",
@@ -937,6 +911,6 @@
       "addedAt": "2026-12-17T04:35:57.491920+00:00"
     }
   ],
-  "total": 39,
+  "total": 38,
   "updated": "2026-12-17T04:36:03.207289+00:00"
 }
