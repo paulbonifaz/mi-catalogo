@@ -546,6 +546,16 @@
       "description": "BMW X1 XDRIVE 28i año 2012, 145 mil kms, full equipo, llantas nuevas bridgestone, documentos al día.\n\nPrecio $13800",
       "removedAt": "2026-12-17T04:37:31.475Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-805c04306283",
+      "title": "HYUNDAI VENUE",
+      "year": "2020",
+      "kms": "117.000 Kms",
+      "price": "$16,500",
+      "description": "Hyundai Venue 1.6 AC TM año 2020, 117 mil kms, llantas nuevas, full equipo, toda prueba. Precio $16500",
+      "removedAt": "2026-12-17T04:38:08.001Z",
+      "reason": "eliminado"
     }
   ]
 }
