@@ -961,28 +961,8 @@
       "fotosChat": 25,
       "priceBefore": "$12,400",
       "addedAt": "2026-12-17T04:35:57.491920+00:00"
-    },
-    {
-      "id": "wa-4e060dd3abef",
-      "title": "SINOTRUK U70B",
-      "price": "$17,400",
-      "year": "2026",
-      "kms": "27.000 Kms",
-      "img": "/fotos/wa-4e060dd3abef.jpg",
-      "images": [
-        "/fotos/wa-4e060dd3abef.jpg"
-      ],
-      "description": "SINOTRUK U70B, AÑO 2026, FULL EQUIPO, 3 FILAS DE ASIENTOS, TRASMISIÓN MANUAL, MOTOR 1.5 TURBO, RECORRIDO 27000 KM, $17400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 1,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:36:03.078734+00:00"
     }
   ],
-  "total": 41,
+  "total": 40,
   "updated": "2026-12-17T04:36:03.207289+00:00"
 }
