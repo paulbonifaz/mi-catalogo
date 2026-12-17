@@ -579,6 +579,16 @@
       "description": "RAM 700 1.3 AC TM DC año 2027, 3 mil kms, ÚNICO DUEÑO, garantía de casa, aros rin 16, lona cubre balde, totalmente nueva. Precio $20500",
       "removedAt": "2026-12-17T04:38:24.571Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-4e060dd3abef",
+      "title": "SINOTRUK U70B",
+      "year": "2026",
+      "kms": "27.000 Kms",
+      "price": "$17,400",
+      "description": "SINOTRUK U70B, AÑO 2026, FULL EQUIPO, 3 FILAS DE ASIENTOS, TRASMISIÓN MANUAL, MOTOR 1.5 TURBO, RECORRIDO 27000 KM, $17400",
+      "removedAt": "2026-12-17T04:38:30.915Z",
+      "reason": "eliminado"
     }
   ]
 }
