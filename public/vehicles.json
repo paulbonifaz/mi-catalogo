@@ -171,7 +171,7 @@
     {
       "id": "1136375978835961",
       "title": "RENAULT DUSTER INTENS",
-      "price": "$17,900",
+      "price": "$17,400",
       "year": "2023",
       "kms": "80.000 Kms",
       "img": "/fotos/1136375978835961.jpg",
@@ -187,12 +187,13 @@
       "description": "RENAULT DUSTER INTENS\n AÑO 2023 \nFULL EQUIPO\nMOTOR 1.6\nTRASMISIÓN MANUAL\nPLACAS T-8 \nRECORRIDO 80000KM.\nPRECIO  $17900",
       "dealer": "CarPlace PAUL",
       "dealerId": "carplace-matriz",
-      "url": "https://www.facebook.com/marketplace/item/1136375978835961/"
+      "url": "https://www.facebook.com/marketplace/item/1136375978835961/",
+      "priceBefore": "$17,900"
     },
     {
       "id": "867533286387297",
       "title": "HYUNDAI KONA GLS HYBRID",
-      "price": "$18,900",
+      "price": "$18,400",
       "year": "2022",
       "kms": "",
       "img": "/fotos/867533286387297.jpg",
@@ -208,7 +209,8 @@
       "description": "HYUNDAI KONA HYBRID GLS\n4X2\nTRASMISIÓN AUTOMÁTICA\nFULL EQUIPO \nAÑO 2022\nRECORRIDO 95000\nMOTOR 1.6\nPAÍS DE ORIGEN COREA\nPRECIO $18900",
       "dealer": "CarPlace PAUL",
       "dealerId": "carplace-matriz",
-      "url": "https://www.facebook.com/marketplace/item/867533286387297/"
+      "url": "https://www.facebook.com/marketplace/item/867533286387297/",
+      "priceBefore": "$18,900"
     },
     {
       "id": "1140064808484521",
@@ -235,7 +237,7 @@
     {
       "id": "3212788602260901",
       "title": "CHEVROLET GRAN VITARA",
-      "price": "$14,400",
+      "price": "$13,900",
       "year": "2015",
       "kms": "140.000 Kms",
       "img": "/fotos/3212788602260901.jpg",
@@ -252,7 +254,7 @@
       "dealer": "CarPlace PAUL",
       "dealerId": "carplace-matriz",
       "url": "https://www.facebook.com/marketplace/item/3212788602260901/",
-      "priceBefore": "$14,700"
+      "priceBefore": "$14,400"
     },
     {
       "id": "2992493651092695",
@@ -494,7 +496,7 @@
     {
       "id": "wa-142037c1c690",
       "title": "NISSAN KICKS DRIVE",
-      "price": "$15,400",
+      "price": "$16,400",
       "year": "2019",
       "kms": "135.000 Kms",
       "img": "/fotos/wa-142037c1c690.jpg",
@@ -515,7 +517,7 @@
       "url": "",
       "fotosChat": 11,
       "addedAt": "2026-10-26T03:17:58.344164+00:00",
-      "priceBefore": "$15,900"
+      "priceBefore": "$15,400"
     },
     {
       "id": "wa-a44a9c8b1b1c",
@@ -727,7 +729,7 @@
     {
       "id": "wa-29b3e5258edf",
       "title": "HAVAL H6",
-      "price": "$15,400",
+      "price": "$14,900",
       "year": "2020",
       "kms": "130.000 Kms",
       "img": "/fotos/wa-29b3e5258edf.jpg",
@@ -747,7 +749,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 15,
-      "priceBefore": "",
+      "priceBefore": "$15,400",
       "addedAt": "2026-11-10T02:23:42.241126+00:00"
     },
     {
@@ -883,7 +885,7 @@
     {
       "id": "wa-9e06cf08fa4b",
       "title": "MAZDA CX-30 CORE",
-      "price": "$25,400",
+      "price": "$24,900",
       "year": "2023",
       "kms": "85.000 Kms",
       "img": "/fotos/wa-9e06cf08fa4b.jpg",
@@ -903,7 +905,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 16,
-      "priceBefore": "",
+      "priceBefore": "$25,400",
       "addedAt": "2026-11-16T20:15:36.191429+00:00"
     },
     {
@@ -961,7 +963,7 @@
     {
       "id": "wa-191b3927d0f2",
       "title": "SUZUKI S-CROSS BOOSTERJET GLS",
-      "price": "$23,400",
+      "price": "$22,900",
       "year": "2024",
       "kms": "40.000 Kms",
       "img": "/fotos/wa-191b3927d0f2.jpg",
@@ -981,7 +983,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 16,
-      "priceBefore": "",
+      "priceBefore": "$23,400",
       "addedAt": "2026-11-24T22:04:30.871267+00:00"
     },
     {
@@ -1035,8 +1037,80 @@
       "fotosChat": 11,
       "priceBefore": "",
       "addedAt": "2026-11-26T16:01:21.637815+00:00"
+    },
+    {
+      "id": "wa-806824ae3e19",
+      "title": "NUEVO KIA SPORTAGE GTLINE",
+      "price": "$29,900",
+      "year": "2026",
+      "kms": "0 Kms",
+      "img": "/fotos/wa-806824ae3e19.jpg",
+      "images": [
+        "/fotos/wa-806824ae3e19.jpg",
+        "/fotos/wa-806824ae3e19_2.jpg",
+        "/fotos/wa-806824ae3e19_3.jpg",
+        "/fotos/wa-806824ae3e19_4.jpg",
+        "/fotos/wa-806824ae3e19_5.jpg",
+        "/fotos/wa-806824ae3e19_6.jpg",
+        "/fotos/wa-806824ae3e19_7.jpg"
+      ],
+      "description": "Nuevo Kia Sportage GTLine , año 2026 , único dueño , motor 2.000 , T/M , dos llaves , mantenimiento y garantía en concesionario ,   20.0000 kilómetros , precio $29.900  , recibimos tú vehículo",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 10,
+      "priceBefore": "",
+      "addedAt": "2026-12-17T04:35:30.945852+00:00"
+    },
+    {
+      "id": "wa-035642d53e47",
+      "title": "FORD ECOSPORT",
+      "price": "$11,900",
+      "year": "2014",
+      "kms": "145.000 Kms",
+      "img": "/fotos/wa-035642d53e47.jpg",
+      "images": [
+        "/fotos/wa-035642d53e47.jpg",
+        "/fotos/wa-035642d53e47_2.jpg",
+        "/fotos/wa-035642d53e47_3.jpg",
+        "/fotos/wa-035642d53e47_4.jpg",
+        "/fotos/wa-035642d53e47_5.jpg",
+        "/fotos/wa-035642d53e47_6.jpg",
+        "/fotos/wa-035642d53e47_7.jpg"
+      ],
+      "description": "FORD ECOSPORT, AÑO 2014, TRASMISIÓN AUTOMÁTICA, FULL EQUIPO, MATRÍCULA AL DÍA, RECORRIDO 145000 KM, $11900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 25,
+      "priceBefore": "$12,400",
+      "addedAt": "2026-12-17T04:35:57.491920+00:00"
+    },
+    {
+      "id": "wa-4e060dd3abef",
+      "title": "SINOTRUK U70B",
+      "price": "$17,400",
+      "year": "2026",
+      "kms": "27.000 Kms",
+      "img": "/fotos/wa-4e060dd3abef.jpg",
+      "images": [
+        "/fotos/wa-4e060dd3abef.jpg"
+      ],
+      "description": "SINOTRUK U70B, AÑO 2026, FULL EQUIPO, 3 FILAS DE ASIENTOS, TRASMISIÓN MANUAL, MOTOR 1.5 TURBO, RECORRIDO 27000 KM, $17400",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 1,
+      "priceBefore": "",
+      "addedAt": "2026-12-17T04:36:03.078734+00:00"
     }
   ],
-  "total": 43,
-  "updated": "2026-11-26T16:01:21.688635+00:00"
+  "total": 46,
+  "updated": "2026-12-17T04:36:03.207289+00:00"
 }
