@@ -571,32 +571,6 @@
       "addedAt": "2026-10-26T03:18:35.981775+00:00"
     },
     {
-      "id": "wa-11bdf89878dc",
-      "title": "BMW X1 XDRIVE 28I",
-      "price": "$13,800",
-      "year": "2012",
-      "kms": "145.000 Kms",
-      "img": "/fotos/wa-11bdf89878dc.jpg",
-      "images": [
-        "/fotos/wa-11bdf89878dc.jpg",
-        "/fotos/wa-11bdf89878dc_2.jpg",
-        "/fotos/wa-11bdf89878dc_3.jpg",
-        "/fotos/wa-11bdf89878dc_4.jpg",
-        "/fotos/wa-11bdf89878dc_5.jpg",
-        "/fotos/wa-11bdf89878dc_6.jpg",
-        "/fotos/wa-11bdf89878dc_7.jpg"
-      ],
-      "description": "BMW X1 XDRIVE 28i año 2012, 145 mil kms, full equipo, llantas nuevas bridgestone, documentos al día.\n\nPrecio $13800",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 11,
-      "priceBefore": "",
-      "addedAt": "2026-10-26T03:58:07.955879+00:00"
-    },
-    {
       "id": "wa-a6241d5c0e74",
       "title": "HAVAL H6",
       "price": "$15,700",
@@ -1085,6 +1059,6 @@
       "addedAt": "2026-12-17T04:36:03.078734+00:00"
     }
   ],
-  "total": 45,
+  "total": 44,
   "updated": "2026-12-17T04:36:03.207289+00:00"
 }
