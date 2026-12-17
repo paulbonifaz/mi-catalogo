@@ -535,6 +535,16 @@
       "description": "Flamante AUDI Q5 QUATTRO (alemán) , año 2013 , T/A , motor 2.000 , asientos de cuero , llantas nuevas , 115.000 kilómetros , precio $16.400 , recibimos tú vehículo",
       "removedAt": "2026-12-17T04:37:26.754Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-11bdf89878dc",
+      "title": "BMW X1 XDRIVE 28I",
+      "year": "2012",
+      "kms": "145.000 Kms",
+      "price": "$13,800",
+      "description": "BMW X1 XDRIVE 28i año 2012, 145 mil kms, full equipo, llantas nuevas bridgestone, documentos al día.\n\nPrecio $13800",
+      "removedAt": "2026-12-17T04:37:31.475Z",
+      "reason": "eliminado"
     }
   ]
 }
