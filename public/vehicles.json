@@ -559,32 +559,6 @@
       "addedAt": "2026-11-10T02:23:42.241126+00:00"
     },
     {
-      "id": "wa-f3e0b58d94ea",
-      "title": "TOYOTA 4RUNNER",
-      "price": "$12,800",
-      "year": "1994",
-      "kms": "236.000 Kms",
-      "img": "/fotos/wa-f3e0b58d94ea.jpg",
-      "images": [
-        "/fotos/wa-f3e0b58d94ea.jpg",
-        "/fotos/wa-f3e0b58d94ea_2.jpg",
-        "/fotos/wa-f3e0b58d94ea_3.jpg",
-        "/fotos/wa-f3e0b58d94ea_4.jpg",
-        "/fotos/wa-f3e0b58d94ea_5.jpg",
-        "/fotos/wa-f3e0b58d94ea_6.jpg",
-        "/fotos/wa-f3e0b58d94ea_7.jpg"
-      ],
-      "description": "Toyota 4Runner 2.4 4X4 AC TM año 94, 236 mil kms, JAPONÉS, impecable, toda prueba. Precio $12800",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 13,
-      "priceBefore": "",
-      "addedAt": "2026-11-13T02:00:13.460129+00:00"
-    },
-    {
       "id": "wa-1e1586fb8a2d",
       "title": "RENAULT LOGAN",
       "price": "$8,400",
@@ -1469,6 +1443,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 59,
+  "total": 58,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
