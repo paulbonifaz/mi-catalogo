@@ -975,32 +975,6 @@
       "addedAt": "2026-12-17T04:44:58.738454+00:00"
     },
     {
-      "id": "wa-b26aed1a9e44",
-      "title": "CHEVROLET SAIL LS",
-      "price": "$12,900",
-      "year": "2020",
-      "kms": "78.000 Kms",
-      "img": "/fotos/wa-b26aed1a9e44.jpg",
-      "images": [
-        "/fotos/wa-b26aed1a9e44.jpg",
-        "/fotos/wa-b26aed1a9e44_2.jpg",
-        "/fotos/wa-b26aed1a9e44_3.jpg",
-        "/fotos/wa-b26aed1a9e44_4.jpg",
-        "/fotos/wa-b26aed1a9e44_5.jpg",
-        "/fotos/wa-b26aed1a9e44_6.jpg",
-        "/fotos/wa-b26aed1a9e44_7.jpg"
-      ],
-      "description": "Chevrolet Sail LS 1.5 AC TM año 2020, 78 mil kms, full equipo, totalmente flamante, toda prueba. Precio $12900",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 10,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:45:26.239372+00:00"
-    },
-    {
       "id": "wa-6aa5e28ce709",
       "title": "DONGFENG HUGE",
       "price": "$20,800",
@@ -1417,6 +1391,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 57,
+  "total": 56,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
