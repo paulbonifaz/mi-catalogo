@@ -678,6 +678,16 @@
       "description": "RENAULT DUSTER INTENS\n AÑO 2023 \nFULL EQUIPO\nMOTOR 1.6\nTRASMISIÓN MANUAL\nPLACAS T-8 \nRECORRIDO 80000KM.\nPRECIO  $17900",
       "removedAt": "2026-12-21T16:59:15.391Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-f3e0b58d94ea",
+      "title": "TOYOTA 4RUNNER",
+      "year": "1994",
+      "kms": "236.000 Kms",
+      "price": "$12,800",
+      "description": "Toyota 4Runner 2.4 4X4 AC TM año 94, 236 mil kms, JAPONÉS, impecable, toda prueba. Precio $12800",
+      "removedAt": "2026-12-21T16:59:22.229Z",
+      "reason": "eliminado"
     }
   ]
 }
