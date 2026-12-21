@@ -235,28 +235,6 @@
       "priceBefore": "$21,400"
     },
     {
-      "id": "3212788602260901",
-      "title": "CHEVROLET GRAN VITARA",
-      "price": "$13,900",
-      "year": "2015",
-      "kms": "140.000 Kms",
-      "img": "/fotos/3212788602260901.jpg",
-      "images": [
-        "/fotos/3212788602260901.jpg",
-        "/fotos/3212788602260901_2.jpg",
-        "/fotos/3212788602260901_3.jpg",
-        "/fotos/3212788602260901_4.jpg",
-        "/fotos/3212788602260901_5.jpg",
-        "/fotos/3212788602260901_6.jpg",
-        "/fotos/3212788602260901_7.jpg"
-      ],
-      "description": "🚙CHEVROLET GRAND VITARA\n👨‍👩‍👧‍👧5 PUERTAS\n⏳️AÑO 2015\n🌬AIRE ACONDICIONADO\n🏁MOTOR 2.0\n📟RECORRIDO 140000 KM\n💣PRECIO $14700",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "url": "https://www.facebook.com/marketplace/item/3212788602260901/",
-      "priceBefore": "$14,400"
-    },
-    {
       "id": "2992493651092695",
       "title": "GREAT WALL H6 LUXURI HYBRID",
       "price": "$20,900",
@@ -1405,6 +1383,6 @@
       "addedAt": "2026-12-17T06:09:51.940806+00:00"
     }
   ],
-  "total": 57,
+  "total": 56,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
