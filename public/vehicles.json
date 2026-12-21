@@ -685,32 +685,6 @@
       "addedAt": "2026-11-13T02:55:58.299380+00:00"
     },
     {
-      "id": "wa-932c696f712b",
-      "title": "FLAMNTE TRAILBLAZER",
-      "price": "$31,600",
-      "year": "2018",
-      "kms": "130.000 Kms",
-      "img": "/fotos/wa-932c696f712b.jpg",
-      "images": [
-        "/fotos/wa-932c696f712b.jpg",
-        "/fotos/wa-932c696f712b_2.jpg",
-        "/fotos/wa-932c696f712b_3.jpg",
-        "/fotos/wa-932c696f712b_4.jpg",
-        "/fotos/wa-932c696f712b_5.jpg",
-        "/fotos/wa-932c696f712b_6.jpg",
-        "/fotos/wa-932c696f712b_7.jpg"
-      ],
-      "description": "Flamnte Trailblazer , año 2018 , motor 2.8 Diesel , 4x4 ,T/A ,tres filas de asientos , llantas nuevas , barra de tiro Chevrolet ,130.000 kilómetros , precio $31.900  recibimos tú vehículo",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 11,
-      "priceBefore": "$31,900",
-      "addedAt": "2026-11-16T20:15:15.930297+00:00"
-    },
-    {
       "id": "wa-9e06cf08fa4b",
       "title": "MAZDA CX-30 CORE",
       "price": "$24,900",
@@ -1361,6 +1335,6 @@
       "addedAt": "2026-12-17T06:09:51.940806+00:00"
     }
   ],
-  "total": 55,
+  "total": 54,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
