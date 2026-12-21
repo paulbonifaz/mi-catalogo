@@ -559,32 +559,6 @@
       "addedAt": "2026-11-10T02:23:42.241126+00:00"
     },
     {
-      "id": "wa-1e1586fb8a2d",
-      "title": "RENAULT LOGAN",
-      "price": "$8,400",
-      "year": "2012",
-      "kms": "115.000 Kms",
-      "img": "/fotos/wa-1e1586fb8a2d.jpg",
-      "images": [
-        "/fotos/wa-1e1586fb8a2d.jpg",
-        "/fotos/wa-1e1586fb8a2d_2.jpg",
-        "/fotos/wa-1e1586fb8a2d_3.jpg",
-        "/fotos/wa-1e1586fb8a2d_4.jpg",
-        "/fotos/wa-1e1586fb8a2d_5.jpg",
-        "/fotos/wa-1e1586fb8a2d_6.jpg",
-        "/fotos/wa-1e1586fb8a2d_7.jpg"
-      ],
-      "description": "Flamante Renault Logan , año 2012 , motor 1.400 , A/C , llantas nuevas ,115.000 kilómetros ,  precio $ 8400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 11,
-      "priceBefore": "",
-      "addedAt": "2026-11-13T02:41:25.638113+00:00"
-    },
-    {
       "id": "wa-63caa8657ce5",
       "title": "PORSCHE CAYENNE S",
       "price": "$58,500",
@@ -1443,6 +1417,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 58,
+  "total": 57,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
