@@ -971,32 +971,6 @@
       "addedAt": "2026-12-17T04:43:25.533881+00:00"
     },
     {
-      "id": "wa-ac80efc43b10",
-      "title": "MITSUBISHI ASX",
-      "price": "$13,900",
-      "year": "2013",
-      "kms": "165.000 Kms",
-      "img": "/fotos/wa-ac80efc43b10.jpg",
-      "images": [
-        "/fotos/wa-ac80efc43b10.jpg",
-        "/fotos/wa-ac80efc43b10_2.jpg",
-        "/fotos/wa-ac80efc43b10_3.jpg",
-        "/fotos/wa-ac80efc43b10_4.jpg",
-        "/fotos/wa-ac80efc43b10_5.jpg",
-        "/fotos/wa-ac80efc43b10_6.jpg",
-        "/fotos/wa-ac80efc43b10_7.jpg"
-      ],
-      "description": "MITSUBISHI ASX AÑO 2013, FULL EQUIPO, TRASMISIÓN AUTOMÁTICA, PALETAS DE CAMBIOS AL VOLANTE, MOTOR 2.0, PAIS DE ORIGEN EEUU, RECORRIDO 165000 KM, $13900.",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 14,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:43:51.479872+00:00"
-    },
-    {
       "id": "wa-da9f833f8be5",
       "title": "KIA SPORTAGE R",
       "price": "$20,800",
@@ -1517,6 +1491,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 61,
+  "total": 60,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
