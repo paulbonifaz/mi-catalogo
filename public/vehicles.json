@@ -1235,32 +1235,6 @@
       "addedAt": "2026-12-21T16:57:24.652482+00:00"
     },
     {
-      "id": "wa-7e7dab15e928",
-      "title": "FLAMNTE TRAILBLAZER",
-      "price": "$31,400",
-      "year": "2018",
-      "kms": "120.000 Kms",
-      "img": "/fotos/wa-7e7dab15e928.jpg",
-      "images": [
-        "/fotos/wa-7e7dab15e928.jpg",
-        "/fotos/wa-7e7dab15e928_2.jpg",
-        "/fotos/wa-7e7dab15e928_3.jpg",
-        "/fotos/wa-7e7dab15e928_4.jpg",
-        "/fotos/wa-7e7dab15e928_5.jpg",
-        "/fotos/wa-7e7dab15e928_6.jpg",
-        "/fotos/wa-7e7dab15e928_7.jpg"
-      ],
-      "description": "Flamnte Trailblazer , año 2018 , motor 2.8 Diesel , 4x4 ,T/A ,tres filas de asientos , llantas nuevas , barra de tiro Chevrolet ,120.000 kilómetros , precio $31.400 recibimos tú vehículo",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 13,
-      "priceBefore": "$32,400",
-      "addedAt": "2026-12-21T16:57:34.911203+00:00"
-    },
-    {
       "id": "wa-09c779c13d27",
       "title": "CHANGAN SO5 DEEPAL",
       "price": "$28,900",
@@ -1391,6 +1365,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 56,
+  "total": 55,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
