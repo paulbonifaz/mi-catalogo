@@ -711,6 +711,16 @@
       "description": "Chevrolet Sail LS 1.5 AC TM año 2020, 78 mil kms, full equipo, totalmente flamante, toda prueba. Precio $12900",
       "removedAt": "2026-12-21T17:02:18.806Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-7e7dab15e928",
+      "title": "FLAMNTE TRAILBLAZER",
+      "year": "2018",
+      "kms": "120.000 Kms",
+      "price": "$31,400",
+      "description": "Flamnte Trailblazer , año 2018 , motor 2.8 Diesel , 4x4 ,T/A ,tres filas de asientos , llantas nuevas , barra de tiro Chevrolet ,120.000 kilómetros , precio $31.400 recibimos tú vehículo",
+      "removedAt": "2026-12-21T17:15:55.899Z",
+      "reason": "eliminado"
     }
   ]
 }
