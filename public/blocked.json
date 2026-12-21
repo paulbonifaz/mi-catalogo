@@ -623,6 +623,16 @@
       "description": "🚙CHEVROLET GRAND VITARA\n👨‍👩‍👧‍👧5 PUERTAS\n⏳️AÑO 2015\n🌬AIRE ACONDICIONADO\n🏁MOTOR 2.0\n📟RECORRIDO 140000 KM\n💣PRECIO $14700",
       "removedAt": "2026-12-21T16:57:44.476Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "1140064808484521",
+      "title": "DONGFENG MAGE T",
+      "year": "2026",
+      "kms": "15.000 Kms",
+      "price": "$20,900",
+      "description": "🚙DONGFENG MAGE T HYBRID\n⏳️AÑO 2026\n💪FULL EQUIPO\n🕹TRASMISIÓN AUTOMÁTICA\n🏙CON TECHO PANORÁMICO 🆓️SISTEMA ADAS\n🏎3 MODOS DE MANEJO (ECO, CONFORT, SPORT)\n📟RECORRIDO 15000 KM\n🎥CAMARA DE VISION PERIFERICA DE 360\n💣PRECIO$21400",
+      "removedAt": "2026-12-21T16:58:05.348Z",
+      "reason": "eliminado"
     }
   ]
 }
