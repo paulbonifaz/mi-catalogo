@@ -689,6 +689,16 @@
       "description": "Toyota 4Runner 2.4 4X4 AC TM año 94, 236 mil kms, JAPONÉS, impecable, toda prueba. Precio $12800",
       "removedAt": "2026-12-21T16:59:22.229Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-1e1586fb8a2d",
+      "title": "RENAULT LOGAN",
+      "year": "2012",
+      "kms": "115.000 Kms",
+      "price": "$8,400",
+      "description": "Flamante Renault Logan , año 2012 , motor 1.400 , A/C , llantas nuevas ,115.000 kilómetros ,  precio $ 8400",
+      "removedAt": "2026-12-21T17:00:44.556Z",
+      "reason": "eliminado"
     }
   ]
 }
