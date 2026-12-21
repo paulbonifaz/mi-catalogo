@@ -645,6 +645,16 @@
       "description": "Flamnte Trailblazer , año 2018 , motor 2.8 Diesel , 4x4 ,T/A ,tres filas de asientos , llantas nuevas , barra de tiro Chevrolet ,130.000 kilómetros , precio $31.900  recibimos tú vehículo",
       "removedAt": "2026-12-21T16:58:09.992Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-04f29ed6f3f0",
+      "title": "HYUNDAI IONIQ",
+      "year": "2018",
+      "kms": "115.000 Kms",
+      "price": "$12,900",
+      "description": "HYUNDAI IONIQ AÑO 2018, HYBRID, TRANSMISIÓN AUTOMÁTICA, FULL EQUIPO, TOTALMENTE FLAMANTE, RECORRIDO 115.00 KM, MANTENIMIENTOS EN CASA, MOTOR 1.6, $14900",
+      "removedAt": "2026-12-21T16:58:22.825Z",
+      "reason": "eliminado"
     }
   ]
 }
