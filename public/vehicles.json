@@ -213,28 +213,6 @@
       "priceBefore": "$18,900"
     },
     {
-      "id": "1140064808484521",
-      "title": "DONGFENG MAGE T",
-      "price": "$20,900",
-      "year": "2026",
-      "kms": "15.000 Kms",
-      "img": "/fotos/1140064808484521.jpg",
-      "images": [
-        "/fotos/1140064808484521.jpg",
-        "/fotos/1140064808484521_2.jpg",
-        "/fotos/1140064808484521_3.jpg",
-        "/fotos/1140064808484521_4.jpg",
-        "/fotos/1140064808484521_5.jpg",
-        "/fotos/1140064808484521_6.jpg",
-        "/fotos/1140064808484521_7.jpg"
-      ],
-      "description": "🚙DONGFENG MAGE T HYBRID\n⏳️AÑO 2026\n💪FULL EQUIPO\n🕹TRASMISIÓN AUTOMÁTICA\n🏙CON TECHO PANORÁMICO 🆓️SISTEMA ADAS\n🏎3 MODOS DE MANEJO (ECO, CONFORT, SPORT)\n📟RECORRIDO 15000 KM\n🎥CAMARA DE VISION PERIFERICA DE 360\n💣PRECIO$21400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "url": "https://www.facebook.com/marketplace/item/1140064808484521/",
-      "priceBefore": "$21,400"
-    },
-    {
       "id": "2992493651092695",
       "title": "GREAT WALL H6 LUXURI HYBRID",
       "price": "$20,900",
@@ -1383,6 +1361,6 @@
       "addedAt": "2026-12-17T06:09:51.940806+00:00"
     }
   ],
-  "total": 56,
+  "total": 55,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
