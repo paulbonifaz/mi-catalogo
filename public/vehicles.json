@@ -927,32 +927,6 @@
       "addedAt": "2026-12-17T04:44:58.738454+00:00"
     },
     {
-      "id": "wa-6aa5e28ce709",
-      "title": "DONGFENG HUGE",
-      "price": "$20,800",
-      "year": "2025",
-      "kms": "15.000 Kms",
-      "img": "/fotos/wa-6aa5e28ce709.jpg",
-      "images": [
-        "/fotos/wa-6aa5e28ce709.jpg",
-        "/fotos/wa-6aa5e28ce709_2.jpg",
-        "/fotos/wa-6aa5e28ce709_3.jpg",
-        "/fotos/wa-6aa5e28ce709_4.jpg",
-        "/fotos/wa-6aa5e28ce709_5.jpg",
-        "/fotos/wa-6aa5e28ce709_6.jpg",
-        "/fotos/wa-6aa5e28ce709_7.jpg"
-      ],
-      "description": "DongFeng Huge 1.5T TA Hybrid año 2025, 15 mil kms, ÚNICO DUEÑO, GARANTÍA DE CASA, totalmente nuevo. Precio $20800",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 9,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T06:01:20.540039+00:00"
-    },
-    {
       "id": "wa-381af8d48e3f",
       "title": "KIA SPORTAGE ACTIVE",
       "price": "$13,700",
@@ -1317,6 +1291,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 53,
+  "total": 52,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
