@@ -744,6 +744,16 @@
       "description": "HYUNDAI KONA HYBRID GLS\n4X2\nTRASMISIÓN AUTOMÁTICA\nFULL EQUIPO \nAÑO 2022\nRECORRIDO 95000\nMOTOR 1.6\nPAÍS DE ORIGEN COREA\nPRECIO $18900",
       "removedAt": "2026-12-21T17:16:39.289Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-6aa5e28ce709",
+      "title": "DONGFENG HUGE",
+      "year": "2025",
+      "kms": "15.000 Kms",
+      "price": "$20,800",
+      "description": "DongFeng Huge 1.5T TA Hybrid año 2025, 15 mil kms, ÚNICO DUEÑO, GARANTÍA DE CASA, totalmente nuevo. Precio $20800",
+      "removedAt": "2026-12-23T00:37:45.643Z",
+      "reason": "eliminado"
     }
   ]
 }
