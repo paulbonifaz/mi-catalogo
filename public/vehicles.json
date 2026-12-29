@@ -797,32 +797,6 @@
       "addedAt": "2026-12-17T04:43:25.533881+00:00"
     },
     {
-      "id": "wa-da9f833f8be5",
-      "title": "KIA SPORTAGE R",
-      "price": "$20,800",
-      "year": "2019",
-      "kms": "120.000 Kms",
-      "img": "/fotos/wa-da9f833f8be5.jpg",
-      "images": [
-        "/fotos/wa-da9f833f8be5.jpg",
-        "/fotos/wa-da9f833f8be5_2.jpg",
-        "/fotos/wa-da9f833f8be5_3.jpg",
-        "/fotos/wa-da9f833f8be5_4.jpg",
-        "/fotos/wa-da9f833f8be5_5.jpg",
-        "/fotos/wa-da9f833f8be5_6.jpg",
-        "/fotos/wa-da9f833f8be5_7.jpg"
-      ],
-      "description": "Kia Sportage R 2.0 AC TM año 2019, 120 mil kms, full equipo, asientos de cuero, llantas nuevas, botón de encendido, mandos al volante, toda prueba. Precio $20800",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 11,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:44:11.212159+00:00"
-    },
-    {
       "id": "wa-b1e82ee7a2c5",
       "title": "NISSAN XTRAIL EPOWER ADVANCE",
       "price": "$33,900",
@@ -1239,6 +1213,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 50,
+  "total": 49,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
