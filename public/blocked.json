@@ -766,6 +766,16 @@
       "description": "Flamante Chevrolet Sail LS , año 2019 , único dueño , motor 1.500 A/C , 150.000 kilómetros ,RTV Quito , precio $12.600 recibimos tú vehículo",
       "removedAt": "2026-12-29T17:56:02.620Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-0cdc3515154c",
+      "title": "HYUNDAI GRAND I10",
+      "year": "2019",
+      "kms": "195.000 Kms",
+      "price": "$11,400",
+      "description": "HYUNDAI GRAND I10, AÑO 2019, CON AIRE ACONDICIONADO, MOTOR 1.2, PAÍS DE ORIGEN INDIA, RECORRIDO 195000 KM, $11400",
+      "removedAt": "2026-12-29T17:56:28.468Z",
+      "reason": "eliminado"
     }
   ]
 }
