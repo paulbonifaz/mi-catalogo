@@ -719,32 +719,6 @@
       "addedAt": "2026-12-17T04:41:55.391277+00:00"
     },
     {
-      "id": "wa-0cdc3515154c",
-      "title": "HYUNDAI GRAND I10",
-      "price": "$11,400",
-      "year": "2019",
-      "kms": "195.000 Kms",
-      "img": "/fotos/wa-0cdc3515154c.jpg",
-      "images": [
-        "/fotos/wa-0cdc3515154c.jpg",
-        "/fotos/wa-0cdc3515154c_2.jpg",
-        "/fotos/wa-0cdc3515154c_3.jpg",
-        "/fotos/wa-0cdc3515154c_4.jpg",
-        "/fotos/wa-0cdc3515154c_5.jpg",
-        "/fotos/wa-0cdc3515154c_6.jpg",
-        "/fotos/wa-0cdc3515154c_7.jpg"
-      ],
-      "description": "HYUNDAI GRAND I10, AÑO 2019, CON AIRE ACONDICIONADO, MOTOR 1.2, PAÍS DE ORIGEN INDIA, RECORRIDO 195000 KM, $11400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 16,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:42:09.672467+00:00"
-    },
-    {
       "id": "wa-de996c71c4c6",
       "title": "TOYOTA YARIS SPORT",
       "price": "$14,900",
@@ -1265,6 +1239,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 51,
+  "total": 50,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
