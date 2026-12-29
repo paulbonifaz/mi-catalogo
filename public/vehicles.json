@@ -589,32 +589,6 @@
       "addedAt": "2026-11-16T20:15:36.191429+00:00"
     },
     {
-      "id": "wa-c61da6583837",
-      "title": "CHEVROLET SAIL LS",
-      "price": "$12,600",
-      "year": "2019",
-      "kms": "150.000 Kms",
-      "img": "/fotos/wa-c61da6583837.jpg",
-      "images": [
-        "/fotos/wa-c61da6583837.jpg",
-        "/fotos/wa-c61da6583837_2.jpg",
-        "/fotos/wa-c61da6583837_3.jpg",
-        "/fotos/wa-c61da6583837_4.jpg",
-        "/fotos/wa-c61da6583837_5.jpg",
-        "/fotos/wa-c61da6583837_6.jpg",
-        "/fotos/wa-c61da6583837_7.jpg"
-      ],
-      "description": "Flamante Chevrolet Sail LS , año 2019 , único dueño , motor 1.500 A/C , 150.000 kilómetros ,RTV Quito , precio $12.600 recibimos tú vehículo",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 11,
-      "priceBefore": "",
-      "addedAt": "2026-11-24T19:42:22.787466+00:00"
-    },
-    {
       "id": "wa-cc7045627f1b",
       "title": "MAZDA NEW CORE CX5 ACE",
       "price": "$22,400",
@@ -1291,6 +1265,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 52,
+  "total": 51,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
