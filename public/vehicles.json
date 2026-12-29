@@ -171,7 +171,7 @@
     {
       "id": "2992493651092695",
       "title": "GREAT WALL H6 LUXURI HYBRID",
-      "price": "$20,900",
+      "price": "$20,400",
       "year": "2023",
       "kms": "85.000 Kms",
       "img": "/fotos/2992493651092695.jpg",
@@ -188,12 +188,12 @@
       "dealer": "CarPlace PAUL",
       "dealerId": "carplace-matriz",
       "url": "https://www.facebook.com/marketplace/item/2992493651092695/",
-      "priceBefore": "$21,500"
+      "priceBefore": "$20,900"
     },
     {
       "id": "1835814584530405",
       "title": "CHERY TIGGO 7PRO PLUS",
-      "price": "$14,800",
+      "price": "$14,200",
       "year": "2022",
       "kms": "80.000 Kms",
       "img": "/fotos/1835814584530405.jpg",
@@ -210,7 +210,7 @@
       "dealer": "CarPlace PAUL",
       "dealerId": "carplace-matriz",
       "url": "https://www.facebook.com/marketplace/item/1835814584530405/",
-      "priceBefore": "$15,350"
+      "priceBefore": "$14,800"
     },
     {
       "id": "2104225413798970",
@@ -774,7 +774,7 @@
     {
       "id": "wa-b1e82ee7a2c5",
       "title": "NISSAN XTRAIL EPOWER ADVANCE",
-      "price": "$33,900",
+      "price": "$31,900",
       "year": "2024",
       "kms": "39.000 Kms",
       "img": "/fotos/wa-b1e82ee7a2c5.jpg",
@@ -794,7 +794,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 11,
-      "priceBefore": "",
+      "priceBefore": "$33,900",
       "addedAt": "2026-12-17T04:44:36.792782+00:00"
     },
     {
@@ -930,7 +930,7 @@
     {
       "id": "wa-85f1831980b8",
       "title": "MITSUBISHI ASX",
-      "price": "$11,800",
+      "price": "$11,600",
       "year": "2011",
       "kms": "175.000 Kms",
       "img": "/fotos/wa-85f1831980b8.jpg",
@@ -950,7 +950,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 12,
-      "priceBefore": "$12,400",
+      "priceBefore": "$11,800",
       "addedAt": "2026-12-17T06:02:34.225170+00:00"
     },
     {
@@ -1160,8 +1160,164 @@
       "fotosChat": 11,
       "priceBefore": "",
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
+    },
+    {
+      "id": "wa-ed4726c2170c",
+      "title": "KIA SOLUTO LX",
+      "price": "$15,300",
+      "year": "2026",
+      "kms": "10.000 Kms",
+      "img": "/fotos/wa-ed4726c2170c.jpg",
+      "images": [
+        "/fotos/wa-ed4726c2170c.jpg",
+        "/fotos/wa-ed4726c2170c_2.jpg",
+        "/fotos/wa-ed4726c2170c_3.jpg",
+        "/fotos/wa-ed4726c2170c_4.jpg",
+        "/fotos/wa-ed4726c2170c_5.jpg",
+        "/fotos/wa-ed4726c2170c_6.jpg",
+        "/fotos/wa-ed4726c2170c_7.jpg"
+      ],
+      "description": "Kia Soluto LX 1.4 AC TM año 2026, 10 mil kms, full equipo, ÚNICO DUEÑO, GARANTÍA DE CASA, PLACAS P-3, TOTALMENTE NUEVO. Precio $15300",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 10,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:10:49.956912+00:00"
+    },
+    {
+      "id": "wa-8e8ef6cc21f3",
+      "title": "CHEVROLET D- MAX",
+      "price": "$28,600",
+      "year": "2024",
+      "kms": "115.000 Kms",
+      "img": "/fotos/wa-8e8ef6cc21f3.jpg",
+      "images": [
+        "/fotos/wa-8e8ef6cc21f3.jpg",
+        "/fotos/wa-8e8ef6cc21f3_2.jpg",
+        "/fotos/wa-8e8ef6cc21f3_3.jpg",
+        "/fotos/wa-8e8ef6cc21f3_4.jpg",
+        "/fotos/wa-8e8ef6cc21f3_5.jpg",
+        "/fotos/wa-8e8ef6cc21f3_6.jpg",
+        "/fotos/wa-8e8ef6cc21f3_7.jpg"
+      ],
+      "description": "Flamante Chevrolet  D- MAX , Hi Ride , año 2024 , único dueño , motor 2.500  diesel , A/C , 4x2 , estribos Keko , carpa tapa balde , 115.000 kilómetros , precio 28.600, recibimos tú vehículo",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 10,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:11:04.067289+00:00"
+    },
+    {
+      "id": "wa-49e26157b3a2",
+      "title": "‎CHEVROLET CRUZE LS",
+      "price": "$8,500",
+      "year": "2014",
+      "kms": "190.000 Kms",
+      "img": "/fotos/wa-49e26157b3a2.jpg",
+      "images": [
+        "/fotos/wa-49e26157b3a2.jpg",
+        "/fotos/wa-49e26157b3a2_2.jpg",
+        "/fotos/wa-49e26157b3a2_3.jpg",
+        "/fotos/wa-49e26157b3a2_4.jpg",
+        "/fotos/wa-49e26157b3a2_5.jpg",
+        "/fotos/wa-49e26157b3a2_6.jpg",
+        "/fotos/wa-49e26157b3a2_7.jpg"
+      ],
+      "description": "‎Chevrolet Cruze LS 2014 full equipo, techo corredizo, vidrios eléctricos, retrovisores eléctricos, aire acondicionado, automático, llantas nuevas, revisiones en Quito, 190 mil km, placas P-9, papeles al día, precio $8.500",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 11,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:11:17.797353+00:00"
+    },
+    {
+      "id": "wa-17dfbe157098",
+      "title": "TOYOTA COROLLA CROSS MID",
+      "price": "$23,900",
+      "year": "2022",
+      "kms": "80.000 Kms",
+      "img": "/fotos/wa-17dfbe157098.jpg",
+      "images": [
+        "/fotos/wa-17dfbe157098.jpg",
+        "/fotos/wa-17dfbe157098_2.jpg",
+        "/fotos/wa-17dfbe157098_3.jpg",
+        "/fotos/wa-17dfbe157098_4.jpg",
+        "/fotos/wa-17dfbe157098_5.jpg",
+        "/fotos/wa-17dfbe157098_6.jpg",
+        "/fotos/wa-17dfbe157098_7.jpg"
+      ],
+      "description": "Toyota Corolla Cross Mid 1.8 Hybrid TA año 2022, 80 mil kms, CHEQUEOS EN CASA, TOTALMENTE NUEVO, mantenimiento de los 80 mil kms con factura. Precio $23900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 11,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:11:30.988320+00:00"
+    },
+    {
+      "id": "wa-8168fed8c2f5",
+      "title": "RENAULT DUSTER INTENS",
+      "price": "$17,400",
+      "year": "2023",
+      "kms": "80.000 Kms",
+      "img": "/fotos/wa-8168fed8c2f5.jpg",
+      "images": [
+        "/fotos/wa-8168fed8c2f5.jpg",
+        "/fotos/wa-8168fed8c2f5_2.jpg",
+        "/fotos/wa-8168fed8c2f5_3.jpg",
+        "/fotos/wa-8168fed8c2f5_4.jpg",
+        "/fotos/wa-8168fed8c2f5_5.jpg",
+        "/fotos/wa-8168fed8c2f5_6.jpg",
+        "/fotos/wa-8168fed8c2f5_7.jpg"
+      ],
+      "description": "RENAULT DUSTER INTENS AÑO 2023, FULL EQUIPO, MOTOR 1.6, TRASMISIÓN MANUAL, PLACAS T-8 RECORRIDO 80000KM, $17400",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 16,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:11:44.591205+00:00"
+    },
+    {
+      "id": "wa-254454105b1d",
+      "title": "NISSAN KICKS DRIVE",
+      "price": "$14,900",
+      "year": "2019",
+      "kms": "118.000 Kms",
+      "img": "/fotos/wa-254454105b1d.jpg",
+      "images": [
+        "/fotos/wa-254454105b1d.jpg",
+        "/fotos/wa-254454105b1d_2.jpg",
+        "/fotos/wa-254454105b1d_3.jpg",
+        "/fotos/wa-254454105b1d_4.jpg",
+        "/fotos/wa-254454105b1d_5.jpg",
+        "/fotos/wa-254454105b1d_6.jpg",
+        "/fotos/wa-254454105b1d_7.jpg"
+      ],
+      "description": "NISSAN KICKS DRIVE, AÑO 2019, FULL EQUIPO, TRASMISIÓN AUTOMÁTICA, MOTOR 1.6,  UNICO DUEÑO, RECORRIDO  118000 KM, $14900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 13,
+      "priceBefore": "",
+      "addedAt": "2026-12-29T18:11:58.253041+00:00"
     }
   ],
-  "total": 47,
-  "updated": "2026-12-17T06:09:51.979588+00:00"
+  "total": 53,
+  "updated": "2026-12-29T18:11:58.300246+00:00"
 }
