@@ -40,5 +40,12 @@
     "title": "TOYOTA FORTUNER",
     "fromPrice": "$22,400",
     "updatedAt": "2026-12-23T00:41:24.939Z"
+  },
+  "wa-60e33a753bb6": {
+    "price": "$2,700",
+    "priceBefore": "$3,200",
+    "title": "VESPA ANIVERSARIO 70",
+    "fromPrice": "$3,200",
+    "updatedAt": "2026-12-29T17:57:23.722Z"
   }
 }
