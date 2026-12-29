@@ -777,6 +777,16 @@
       "description": "HYUNDAI GRAND I10, AÑO 2019, CON AIRE ACONDICIONADO, MOTOR 1.2, PAÍS DE ORIGEN INDIA, RECORRIDO 195000 KM, $11400",
       "removedAt": "2026-12-29T17:56:28.468Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-da9f833f8be5",
+      "title": "KIA SPORTAGE R",
+      "year": "2019",
+      "kms": "120.000 Kms",
+      "price": "$20,800",
+      "description": "Kia Sportage R 2.0 AC TM año 2019, 120 mil kms, full equipo, asientos de cuero, llantas nuevas, botón de encendido, mandos al volante, toda prueba. Precio $20800",
+      "removedAt": "2026-12-29T17:56:45.604Z",
+      "reason": "eliminado"
     }
   ]
 }
