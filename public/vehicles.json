@@ -1110,32 +1110,6 @@
       "addedAt": "2026-12-21T16:57:54.832763+00:00"
     },
     {
-      "id": "wa-7c585260a581",
-      "title": "FIAT 500 LOUNGE",
-      "price": "$13,400",
-      "year": "2020",
-      "kms": "",
-      "img": "/fotos/wa-7c585260a581.jpg",
-      "images": [
-        "/fotos/wa-7c585260a581.jpg",
-        "/fotos/wa-7c585260a581_2.jpg",
-        "/fotos/wa-7c585260a581_3.jpg",
-        "/fotos/wa-7c585260a581_4.jpg",
-        "/fotos/wa-7c585260a581_5.jpg",
-        "/fotos/wa-7c585260a581_6.jpg",
-        "/fotos/wa-7c585260a581_7.jpg"
-      ],
-      "description": "FIAT 500 LOUNGE, AÑO 2020, TRASMISIÓN MANUAL DE 6 VELOCIDADES, MOTOR 1.4 MUY ECONÓMICO, PAÍS DE ORIGEN POLONIA, RECORRIDO 65000, $13400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 14,
-      "priceBefore": "",
-      "addedAt": "2026-12-21T16:58:01.117409+00:00"
-    },
-    {
       "id": "wa-70c890436bb8",
       "title": "FORD ESCAPE",
       "price": "$12,500",
@@ -1318,6 +1292,6 @@
       "addedAt": "2026-12-29T18:11:58.253041+00:00"
     }
   ],
-  "total": 53,
+  "total": 52,
   "updated": "2026-12-29T18:11:58.300246+00:00"
 }
