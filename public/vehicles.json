@@ -798,32 +798,6 @@
       "addedAt": "2026-12-17T04:44:36.792782+00:00"
     },
     {
-      "id": "wa-1558c04b473b",
-      "title": "VOLKSWAGEN NEW JETTA",
-      "price": "$12,500",
-      "year": "2011",
-      "kms": "190.000 Kms",
-      "img": "/fotos/wa-1558c04b473b.jpg",
-      "images": [
-        "/fotos/wa-1558c04b473b.jpg",
-        "/fotos/wa-1558c04b473b_2.jpg",
-        "/fotos/wa-1558c04b473b_3.jpg",
-        "/fotos/wa-1558c04b473b_4.jpg",
-        "/fotos/wa-1558c04b473b_5.jpg",
-        "/fotos/wa-1558c04b473b_6.jpg",
-        "/fotos/wa-1558c04b473b_7.jpg"
-      ],
-      "description": "Flamante  Volkswagen New Jetta  , único dueño , año 2011 , motor 2.500 , gasolina , T/M , techo corredizo , Aros  rin 17 (MK5 ) , 190.000 kilómetros  RTV Quito , precio $12.500 recibimos tú vehículo",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 10,
-      "priceBefore": "",
-      "addedAt": "2026-12-17T04:44:58.738454+00:00"
-    },
-    {
       "id": "wa-381af8d48e3f",
       "title": "KIA SPORTAGE ACTIVE",
       "price": "$13,700",
@@ -1188,6 +1162,6 @@
       "addedAt": "2026-12-21T16:58:11.087444+00:00"
     }
   ],
-  "total": 48,
+  "total": 47,
   "updated": "2026-12-17T06:09:51.979588+00:00"
 }
