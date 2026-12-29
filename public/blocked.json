@@ -799,6 +799,16 @@
       "description": "Flamante Nissan Kicks Drive , año 2019 , motor 1.600 , A/C ,vidrios y retrovisores eléctricos , 135.000 kilómetros , precio $15.900 recibimos tú vehículo",
       "removedAt": "2026-12-29T17:56:59.543Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-1558c04b473b",
+      "title": "VOLKSWAGEN NEW JETTA",
+      "year": "2011",
+      "kms": "190.000 Kms",
+      "price": "$12,500",
+      "description": "Flamante  Volkswagen New Jetta  , único dueño , año 2011 , motor 2.500 , gasolina , T/M , techo corredizo , Aros  rin 17 (MK5 ) , 190.000 kilómetros  RTV Quito , precio $12.500 recibimos tú vehículo",
+      "removedAt": "2026-12-29T17:57:28.116Z",
+      "reason": "eliminado"
     }
   ]
 }
