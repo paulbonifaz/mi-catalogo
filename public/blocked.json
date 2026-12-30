@@ -832,6 +832,16 @@
       "description": "Flamante Haval H6 , motor Mistubishi 2.4 (no es turbo) , T/A , asientos de cuero , techo corredizo , A/C , vidrios eléctricos, 130mil km, año 2018, cero choques, precio  $ 13.200 , recibimos tú vehículo",
       "removedAt": "2026-12-30T00:24:08.047Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-730c010ae8eb",
+      "title": "HYUNDAI CRETA GS",
+      "year": "2018",
+      "kms": "45.000 Kms",
+      "price": "$18,400",
+      "description": "Flamante Hyundai Creta GS , año 2018 , A/C  , mantenimiento en concesionario Hyundai , 45.000 kilómetros , aros y llantas continental nuevas , matrícula RTV en Quito , precio $18.400\n\nRecibimos tú vehículo",
+      "removedAt": "2026-12-30T21:59:23.471Z",
+      "reason": "eliminado"
     }
   ]
 }
