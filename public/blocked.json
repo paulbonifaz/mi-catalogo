@@ -843,6 +843,16 @@
       "description": "Flamante Hyundai Creta GS , año 2018 , A/C  , mantenimiento en concesionario Hyundai , 45.000 kilómetros , aros y llantas continental nuevas , matrícula RTV en Quito , precio $18.400\n\nRecibimos tú vehículo",
       "removedAt": "2026-12-30T21:59:23.471Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-17dfbe157098",
+      "title": "TOYOTA COROLLA CROSS MID",
+      "year": "2022",
+      "kms": "80.000 Kms",
+      "price": "$23,900",
+      "description": "Toyota Corolla Cross Mid 1.8 Hybrid TA año 2022, 80 mil kms, CHEQUEOS EN CASA, TOTALMENTE NUEVO, mantenimiento de los 80 mil kms con factura. Precio $23900",
+      "removedAt": "2026-12-30T21:59:36.431Z",
+      "reason": "eliminado"
     }
   ]
 }
