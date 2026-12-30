@@ -1264,8 +1264,34 @@
       "fotosChat": 13,
       "priceBefore": "",
       "addedAt": "2026-12-29T18:11:58.253041+00:00"
+    },
+    {
+      "id": "wa-cc9a68f49d7d",
+      "title": "FORD EDGE SE",
+      "price": "$14,400",
+      "year": "2013",
+      "kms": "145.000 Kms",
+      "img": "/fotos/wa-cc9a68f49d7d.jpg",
+      "images": [
+        "/fotos/wa-cc9a68f49d7d.jpg",
+        "/fotos/wa-cc9a68f49d7d_2.jpg",
+        "/fotos/wa-cc9a68f49d7d_3.jpg",
+        "/fotos/wa-cc9a68f49d7d_4.jpg",
+        "/fotos/wa-cc9a68f49d7d_5.jpg",
+        "/fotos/wa-cc9a68f49d7d_6.jpg",
+        "/fotos/wa-cc9a68f49d7d_7.jpg"
+      ],
+      "description": "Flamante Ford Edge SE  (Canadá) , año 2013 , único dueño , motor 3.400 , T/A , 4x2  , llantas nuevas , RTV Quito , 145.000 kilómetros , dos llaves , precio $14400 ,recibimos tú vehículo",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 11,
+      "priceBefore": "",
+      "addedAt": "2026-12-30T15:49:47.441671+00:00"
     }
   ],
-  "total": 51,
-  "updated": "2026-12-29T18:11:58.300246+00:00"
+  "total": 52,
+  "updated": "2026-12-30T15:49:47.467554+00:00"
 }
