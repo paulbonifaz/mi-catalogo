@@ -1188,32 +1188,6 @@
       "addedAt": "2026-12-29T18:11:17.797353+00:00"
     },
     {
-      "id": "wa-8168fed8c2f5",
-      "title": "RENAULT DUSTER INTENS",
-      "price": "$17,400",
-      "year": "2023",
-      "kms": "80.000 Kms",
-      "img": "/fotos/wa-8168fed8c2f5.jpg",
-      "images": [
-        "/fotos/wa-8168fed8c2f5.jpg",
-        "/fotos/wa-8168fed8c2f5_2.jpg",
-        "/fotos/wa-8168fed8c2f5_3.jpg",
-        "/fotos/wa-8168fed8c2f5_4.jpg",
-        "/fotos/wa-8168fed8c2f5_5.jpg",
-        "/fotos/wa-8168fed8c2f5_6.jpg",
-        "/fotos/wa-8168fed8c2f5_7.jpg"
-      ],
-      "description": "RENAULT DUSTER INTENS AÑO 2023, FULL EQUIPO, MOTOR 1.6, TRASMISIÓN MANUAL, PLACAS T-8 RECORRIDO 80000KM, $17400",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 16,
-      "priceBefore": "",
-      "addedAt": "2026-12-29T18:11:44.591205+00:00"
-    },
-    {
       "id": "wa-254454105b1d",
       "title": "NISSAN KICKS DRIVE",
       "price": "$14,900",
@@ -1318,6 +1292,6 @@
       "addedAt": "2026-12-30T16:01:06.417386+00:00"
     }
   ],
-  "total": 53,
+  "total": 52,
   "updated": "2026-12-30T16:01:13.257244+00:00"
 }
