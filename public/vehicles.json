@@ -1342,34 +1342,8 @@
       "fotosChat": 14,
       "priceBefore": "",
       "addedAt": "2026-12-30T16:01:06.417386+00:00"
-    },
-    {
-      "id": "wa-730c010ae8eb",
-      "title": "HYUNDAI CRETA GS",
-      "price": "$18,400",
-      "year": "2018",
-      "kms": "45.000 Kms",
-      "img": "/fotos/wa-730c010ae8eb.jpg",
-      "images": [
-        "/fotos/wa-730c010ae8eb.jpg",
-        "/fotos/wa-730c010ae8eb_2.jpg",
-        "/fotos/wa-730c010ae8eb_3.jpg",
-        "/fotos/wa-730c010ae8eb_4.jpg",
-        "/fotos/wa-730c010ae8eb_5.jpg",
-        "/fotos/wa-730c010ae8eb_6.jpg",
-        "/fotos/wa-730c010ae8eb_7.jpg"
-      ],
-      "description": "Flamante Hyundai Creta GS , año 2018 , A/C  , mantenimiento en concesionario Hyundai , 45.000 kilómetros , aros y llantas continental nuevas , matrícula RTV en Quito , precio $18.400\n\nRecibimos tú vehículo",
-      "dealer": "CarPlace PAUL",
-      "dealerId": "carplace-matriz",
-      "tipo": "auto",
-      "source": "wa",
-      "url": "",
-      "fotosChat": 10,
-      "priceBefore": "",
-      "addedAt": "2026-12-30T16:01:13.212188+00:00"
     }
   ],
-  "total": 55,
+  "total": 54,
   "updated": "2026-12-30T16:01:13.257244+00:00"
 }
