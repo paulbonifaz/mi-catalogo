@@ -821,6 +821,16 @@
       "description": "FIAT 500 LOUNGE, AÑO 2020, TRASMISIÓN MANUAL DE 6 VELOCIDADES, MOTOR 1.4 MUY ECONÓMICO, PAÍS DE ORIGEN POLONIA, RECORRIDO 65000, $13400",
       "removedAt": "2026-12-29T18:19:53.645Z",
       "reason": "eliminado"
+    },
+    {
+      "id": "wa-064ba77a2e50",
+      "title": "HAVAL H6",
+      "year": "2018",
+      "kms": "130.000 Kms",
+      "price": "$11,500",
+      "description": "Flamante Haval H6 , motor Mistubishi 2.4 (no es turbo) , T/A , asientos de cuero , techo corredizo , A/C , vidrios eléctricos, 130mil km, año 2018, cero choques, precio  $ 13.200 , recibimos tú vehículo",
+      "removedAt": "2026-12-30T00:24:08.047Z",
+      "reason": "eliminado"
     }
   ]
 }
