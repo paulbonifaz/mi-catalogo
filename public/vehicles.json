@@ -308,7 +308,7 @@
     {
       "id": "wa-4238cda41e63",
       "title": "TOYOTA FORTUNER",
-      "price": "$21,500",
+      "price": "$21,700",
       "year": "2013",
       "kms": "220.000 Kms",
       "img": "/fotos/wa-4238cda41e63.jpg",
@@ -328,7 +328,7 @@
       "source": "wa",
       "url": "",
       "addedAt": "2026-10-21T01:54:29.620179+00:00",
-      "priceBefore": "$22,700"
+      "priceBefore": "$21,700"
     },
     {
       "id": "wa-a44a9c8b1b1c",
@@ -904,7 +904,7 @@
     {
       "id": "wa-85f1831980b8",
       "title": "MITSUBISHI ASX",
-      "price": "$11,600",
+      "price": "$11,800",
       "year": "2011",
       "kms": "175.000 Kms",
       "img": "/fotos/wa-85f1831980b8.jpg",
@@ -924,7 +924,7 @@
       "source": "wa",
       "url": "",
       "fotosChat": 12,
-      "priceBefore": "$11,800",
+      "priceBefore": "$11,600",
       "addedAt": "2026-12-17T06:02:34.225170+00:00"
     },
     {
@@ -1290,8 +1290,86 @@
       "fotosChat": 11,
       "priceBefore": "",
       "addedAt": "2026-12-30T15:49:47.441671+00:00"
+    },
+    {
+      "id": "wa-790ae5706454",
+      "title": "VOLKSWAGEN JETTA EUROPA",
+      "price": "$9,900",
+      "year": "2009",
+      "kms": "110.000 Kms",
+      "img": "/fotos/wa-790ae5706454.jpg",
+      "images": [
+        "/fotos/wa-790ae5706454.jpg",
+        "/fotos/wa-790ae5706454_2.jpg",
+        "/fotos/wa-790ae5706454_3.jpg",
+        "/fotos/wa-790ae5706454_4.jpg",
+        "/fotos/wa-790ae5706454_5.jpg",
+        "/fotos/wa-790ae5706454_6.jpg",
+        "/fotos/wa-790ae5706454_7.jpg"
+      ],
+      "description": "VOLKSWAGEN JETTA EUROPA, AÑO 2009, MOTOR 2.0, MATRÍCULA 2026, RECORRIDO 110000 KM, $9900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 11,
+      "priceBefore": "",
+      "addedAt": "2026-12-30T16:00:59.560365+00:00"
+    },
+    {
+      "id": "wa-5d253bf41255",
+      "title": "FORD EXPLORER XLT",
+      "price": "$23,900",
+      "year": "2015",
+      "kms": "155.000 Kms",
+      "img": "/fotos/wa-5d253bf41255.jpg",
+      "images": [
+        "/fotos/wa-5d253bf41255.jpg",
+        "/fotos/wa-5d253bf41255_2.jpg",
+        "/fotos/wa-5d253bf41255_3.jpg",
+        "/fotos/wa-5d253bf41255_4.jpg",
+        "/fotos/wa-5d253bf41255_5.jpg",
+        "/fotos/wa-5d253bf41255_6.jpg",
+        "/fotos/wa-5d253bf41255_7.jpg"
+      ],
+      "description": "FORD EXPLORER XLT AÑO 2015, FULL EQUIPO, 4X4,  TRASMISIÓN AUTOMÁTICA, MOTOR 3.5, FLEX FUEL, PAIS DE ORIGEN EEUU, RECORRIDO 155000 KM, $23900",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 14,
+      "priceBefore": "",
+      "addedAt": "2026-12-30T16:01:06.417386+00:00"
+    },
+    {
+      "id": "wa-730c010ae8eb",
+      "title": "HYUNDAI CRETA GS",
+      "price": "$18,400",
+      "year": "2018",
+      "kms": "45.000 Kms",
+      "img": "/fotos/wa-730c010ae8eb.jpg",
+      "images": [
+        "/fotos/wa-730c010ae8eb.jpg",
+        "/fotos/wa-730c010ae8eb_2.jpg",
+        "/fotos/wa-730c010ae8eb_3.jpg",
+        "/fotos/wa-730c010ae8eb_4.jpg",
+        "/fotos/wa-730c010ae8eb_5.jpg",
+        "/fotos/wa-730c010ae8eb_6.jpg",
+        "/fotos/wa-730c010ae8eb_7.jpg"
+      ],
+      "description": "Flamante Hyundai Creta GS , año 2018 , A/C  , mantenimiento en concesionario Hyundai , 45.000 kilómetros , aros y llantas continental nuevas , matrícula RTV en Quito , precio $18.400\n\nRecibimos tú vehículo",
+      "dealer": "CarPlace PAUL",
+      "dealerId": "carplace-matriz",
+      "tipo": "auto",
+      "source": "wa",
+      "url": "",
+      "fotosChat": 10,
+      "priceBefore": "",
+      "addedAt": "2026-12-30T16:01:13.212188+00:00"
     }
   ],
-  "total": 52,
-  "updated": "2026-12-30T15:49:47.467554+00:00"
+  "total": 55,
+  "updated": "2026-12-30T16:01:13.257244+00:00"
 }
